@@ -16,7 +16,7 @@ namespace webapi.Controllers
         private readonly IConfiguration _configuration;
         static List<User> users = new List<User>()
         {
-            new User(){ UserName = "pradeep@gmail.com", FullName = "Pradeep Shet", Password = "123", UserId = 1}
+            new User(){ UserName = "bhushan@gmail.com", FullName = "Bhushan Gavhale", Password = "123", UserId = 1}
             ,new User(){ UserName = "admin@gmail.com", FullName = "Xyz", Password = "1234", UserId = 2}
         };
         public AuthController(IConfiguration configuration)
